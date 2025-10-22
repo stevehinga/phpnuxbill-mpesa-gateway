@@ -1,0 +1,22 @@
+MPesa Payment Gateway Plugin for PHPNuxBill
+
+Manual Installation:
+1. Copy mpesa.php to system/paymentgateway/
+2. Copy ui/mpesa.tpl to system/paymentgateway/ui/
+3. Go to Admin → Settings → Payment Gateway → MPesa
+4. Enter your credentials (Consumer Key, Secret, Shortcode, Passkey)
+5. Save
+
+Automatic (Plugin Manager) Installation:
+Zip this structure:
+  system/
+    paymentgateway/
+      mpesa.php
+      ui/mpesa.tpl
+  install.txt
+  license.txt
+  changelog.txt
+Upload via Plugin Manager.
+
+Callback URL:
+https://YOURDOMAIN/index.php?_route=callback/mpesa
